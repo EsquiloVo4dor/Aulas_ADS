@@ -1,0 +1,12 @@
+nome = str(input("Digite o seu nome: "))
+nomeProduto = str(input("Digite o nome do produto: "))
+quantidade = int(input("Digite a quantidade do produto: "))
+preco = float(10)
+valorTotal = float(preco * quantidade)
+
+print("===== Resumo Compra =====")
+print("Cliente: ", nome)
+print("Produto: ", nomeProduto)
+print("Preço unitário: ", preco)
+print("Quantidade: ", quantidade)
+print("Preço total: ", valorTotal)
